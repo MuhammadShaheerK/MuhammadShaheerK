@@ -1,56 +1,27 @@
-# Hi 👋 I'm Muhammad Shaheer Khan
+# Muhammad Shaheer Khan
 
-Computer Engineering student in my final year at **Middle East Technical University (METU)**, focused on **Machine Learning, Computer Vision, and AI Engineering**.
+Final-year Computer Engineering student at ODTÜ (Middle East Technical University) in Ankara, graduating in May–June 2027. My experience is in computer vision and applied machine learning, and I’m interested in applying it to robotics and perception.
 
-I'm interested in building practical ML systems, from data preprocessing and model development to evaluation and deployment.
+[Download my CV](https://github.com/MuhammadShaheerK/MuhammadShaheerK/raw/refs/heads/main/Muhammad-Shaheer-Khan-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/muhammadshaheer-khan/) · [Email](mailto:shaheer12k9@gmail.com)
 
-📄 **[Download my CV](https://github.com/MuhammadShaheerK/MuhammadShaheerK/raw/refs/heads/main/Muhammad-Shaheer-Khan-CV.pdf)**
+## Projects
 
-## 🎓 Currently
+- **HOOPS — Basketball Video Analysis** · Ongoing final-year team project. I benchmarked WASB and YOLO26l for ball detection in fixed-camera basketball footage, integrated both detectors into our Python video pipeline, and added tests for frame order, timestamps, and coordinate conversion.
+- **[Task Manager CLI + API](https://github.com/MuhammadShaheerK/task-manager-cli)** · Python task manager with a FastAPI interface, CSV persistence, and automated CLI and API tests.
+- **[Logistic Regression from Scratch](https://github.com/MuhammadShaheerK/cs229-logistic-regression-from-scratch)** · NumPy implementation of binary logistic regression with an intercept, training-only preprocessing, and probability-based evaluation.
 
-🔹 **Final-Year Computer Engineering Student @ METU** — expecting to graduate in May–June 2027.
+## Experience
 
-📚 **Relevant Coursework:** Image Processing, Introduction to Computer Graphics, Introduction to Robotics, Software Construction, and Senior Design Project.
+- **Computer Vision Intern · Aremak** · Trained and benchmarked YOLOv8 models for real-time people detection, achieving **0.91 mAP** and **35+ FPS**. Exported the trained models to OpenVINO and TensorRT formats.
+- **Machine Learning Intern · Optiway Solutions** · Engineered features from dissolved gas analysis data for transformer fault diagnosis, improving XGBoost accuracy from **81.5% to 90.4%**.
 
-## 💼 Experience
+## Technical Skills
 
-🔹 **Machine Learning Intern @ Optiway Solutions** — developed ML models for transformer fault diagnosis using Dissolved Gas Analysis (DGA), improving XGBoost accuracy from **81.5% to 90.4%** through feature engineering.
+- **Programming** · Python, C++, C, SQL
+- **Computer Vision and ML** · YOLOv8, OpenCV, PyTorch, scikit-learn, XGBoost
+- **Model Export** · OpenVINO, TensorRT
+- **Software** · Git, Linux, FastAPI, automated testing
 
-🔹 **Computer Vision Intern @ Aremak** — trained YOLOv8 models for real-time people detection, achieving **0.91 mAP** and **35+ FPS**. Exported models to OpenVINO and TensorRT for edge devices.
+## Selected Coursework
 
-## 🛠️ Projects
-
-- **HOOPS — Basketball Video Analysis** *(ongoing final-year project)* — developing an offline system to analyze basketball games recorded from a fixed camera. The project covers player and ball detection and tracking, court mapping, possession analysis, and shot analysis.
-
-- **Transformer Fault Diagnosis** — ML pipeline for classifying transformer faults using DGA data, with Random Forest, XGBoost, feature engineering, and synthetic data augmentation using SMOTE, CTGAN, and TVAE.<br>
-  *Internal company project — source code is not publicly available.*
-
-- **YOLOv8 People Detection** — real-time object detection using YOLOv8, with model export to OpenVINO and TensorRT.<br>
-  *Internal company project — source code is not publicly available.*
-
-- **[Task Manager CLI + API](https://github.com/MuhammadShaheerK/task-manager-cli)** — Python task manager with a FastAPI interface, CSV persistence, and automated CLI/API tests.
-
-- **[Linear Regression from Scratch](https://github.com/MuhammadShaheerK/linear-regression-from-scratch)** — NumPy batch gradient descent with reproducible convergence experiments and a sklearn comparison.
-
-- **[Logistic Regression from Scratch](https://github.com/MuhammadShaheerK/cs229-logistic-regression-from-scratch)** — NumPy binary classification with training-only preprocessing, an intercept, and probability-based evaluation.
-
-## 📖 Currently Learning
-
-- **PyTorch** — deep learning and neural networks
-- **Docker** — containerization and reproducible environments
-- **Linux** — development workflows and command-line tools
-- **SQL** — querying and working with structured data
-
-## 💻 Tech Stack
-
-**Languages:** Python, C++, C, SQL<br>
-**Machine Learning & Computer Vision:** Scikit-learn, XGBoost, YOLOv8, OpenVINO, TensorRT<br>
-**Data Analysis:** NumPy, pandas<br>
-**Tools:** Git, Jupyter Notebook, Google Colab, VS Code<br>
-**Hands-on familiarity:** OpenCV, PyTorch, object tracking, video processing, model inference, ONNX<br>
-**Basic experience:** FastAPI, REST APIs, automated testing, GitHub, Docker, Linux
-
-## 🤝 Connect with Me
-
-📧 **Email:** [shaheer12k9@gmail.com](mailto:shaheer12k9@gmail.com)<br>
-💼 **LinkedIn:** [Muhammad Shaheer Khan](https://www.linkedin.com/in/muhammadshaheer-khan/)
+Introduction to Robotics, Image Processing, Computer Graphics, and Software Construction.
